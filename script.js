@@ -1,5 +1,5 @@
 function greet(name) {
-  return "Hi, " + name + "!";
+  return "Hello, " + name + "!";
 }
 
 // In the browser: show a message on the page
@@ -11,3 +11,14 @@ if (typeof document !== "undefined") {
 if (typeof module !== "undefined") {
   module.exports = { greet };
 }
+
+
+
+
+
+
+
+
+
+
+
